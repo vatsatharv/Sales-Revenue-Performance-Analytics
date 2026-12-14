@@ -13,7 +13,7 @@ Identify the factors affecting profitability and determine
 opportunities to improve overall business performance.
 
 KEY AREAS OF ANALYSIS:
-1. Overall Sales and Profitability
+--  1. Overall Sales and Profitability
 	# Overall Business Performance
 SELECT
     SUM(Sales) AS Total_Sales,
@@ -22,7 +22,7 @@ SELECT
     COUNT(DISTINCT `Order ID`) AS Total_Orders
 FROM orders;
 
-2. Category and Subcategory Performance
+-- 2. Category and Subcategory Performance
 # Category Performance
 SELECT
     Category,
@@ -59,7 +59,7 @@ FROM orders
 GROUP BY `Sub-Category`
 ORDER BY Total_Profit ASC;
 
-3. Discount Impact on Profitability
+--  3. Discount Impact on Profitability
 SELECT
     Discount,
     COUNT(*) AS Transaction_Lines,
@@ -73,7 +73,7 @@ FROM orders
 GROUP BY Discount
 ORDER BY Discount;
 
-4. Regional Performance
+-- 4. Regional Performance
 
 SELECT
     o.Region,
@@ -94,7 +94,7 @@ GROUP BY
 ORDER BY Total_Profit DESC;
 
 
-5. Returned Orders
+-- 5. Returned Orders
 
 SELECT
     CASE
@@ -119,7 +119,7 @@ LEFT JOIN (
     ON o.`Order ID` = r.`Order ID`
 GROUP BY Return_Status;
 
-6. Sales and Profit Trends
+-- 6. Sales and Profit Trends
 
 SELECT
     DATE_FORMAT(`Order Date`, '%Y-%m') AS Order_Month,
