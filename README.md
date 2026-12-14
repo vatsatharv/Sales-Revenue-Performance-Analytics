@@ -226,13 +226,12 @@ Sales-Revenue-Performance-Analytics/
 │   └── cleaned/
 │
 ├── notebooks/
-│   ├── 01_Data_Cleaning.ipynb
-│   └── 02_Exploratory_Data_Analysis.ipynb
+│   ├── Sales_Revenue_Analysis.ipynb
 │
 ├── sql/
 │   └── Sales_Analysis.sql
 │
-├── powerbi/
+├── Visualizations/
 │   └── Sales_Revenue_Performance_Dashboard.pbix
 │
 ├── report/
